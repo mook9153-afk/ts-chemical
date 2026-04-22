@@ -242,6 +242,7 @@ function MatchPage() {
         p_total_quantity: totalQuantity.trim() || null,
         p_memo: memo.trim() || null,
         p_items: items,
+        p_department: 'chemical',
       })
 
       if (rpcError) throw rpcError

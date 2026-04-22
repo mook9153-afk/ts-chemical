@@ -2,11 +2,11 @@ function Footer() {
   return (
     <footer className="site-footer">
       <div className="site-footer-inner">
-        <div className="footer-logo">iceasy</div>
+        <div className="footer-logo">태성화학</div>
         <p className="footer-desc">
-          콜드체인 박스 & 냉매, 더 나은 조건으로 매칭해드립니다.
+          태성화학 | 콜드체인 포장재 전문
         </p>
-        <div className="footer-copy">© 2026 iceasy. All rights reserved.</div>
+        <div className="footer-copy">© 2026 태성화학. All rights reserved.</div>
       </div>
     </footer>
   )

@@ -39,11 +39,11 @@ function HomePage() {
     <Layout>
       <div className="container">
         <div className="home-brand">
-          <div className="home-logo">iceasy</div>
+          <div className="home-logo">태성화학</div>
           <div className="home-logo-tag">박스 & 냉매 전문</div>
         </div>
 
-        <h1 className="hero-headline">사용 제품 매칭 서비스</h1>
+        <h1 className="hero-headline">맞춤 포장재 견적 요청</h1>
         <p className="hero-sub">
           사용 중인 제품의 스펙을 입력해주세요. 더 나은 조건을 제안드립니다.
         </p>
@@ -73,7 +73,7 @@ function HomePage() {
 
         <div className="trust">
           <div className="trust-title">
-            콜드체인 업체가 iceasy를 선택하는 이유
+            태성화학을 선택하는 이유
           </div>
           <div className="trust-list">
             {trust.map((item, i) => (
